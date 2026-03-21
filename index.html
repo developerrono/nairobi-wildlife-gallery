@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nairobi Wildlife</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+<header class="nav container">
+  <h1>NAIROBI</h1>
+  <nav>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h2>WILDLIFE<br/>IN NAIROBI</h2>
+    <p>Urban wilderness in monochrome</p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section container">
+  <h2>FEATURED</h2>
+  <p>Captured across Nairobi</p>
+
+  <div class="gallery">
+
+    <div class="gallery-item wide">
+      <img src="assets/gallery-lion.jfif" />
+      <div class="overlay"><h3>Lion</h3></div>
+    </div>
+
+    <div class="gallery-item tall">
+      <img src="assets/gallery-giraffe.jfif" />
+      <div class="overlay"><h3>Giraffe</h3></div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="assets/gallery-rhino.jfif" />
+      <div class="overlay"><h3>Rhino</h3></div>
+    </div>
+
+    <div class="gallery-item wide">
+      <img src="assets/journal-zebras.jpg" />
+      <div class="overlay"><h3>Zebras</h3></div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="assets/gallery-bird.jpg" />
+      <div class="overlay"><h3>Bird</h3></div>
+    </div>
+
+    <div class="gallery-item tall">
+      <img src="assets/gallery-lion.jfif" />
+      <div class="overlay"><h3>Wild Life</h3></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section container">
+  <h2>ABOUT</h2>
+  <p>
+    Nairobi is the only city in the world with a national park inside it.
+    This gallery blends modern minimalism with raw wildlife energy.
+  </p>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Nairobi Wildlife</p>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <img id="lightbox-img" src="" />
+</div>
+
+<script>
+  const images = document.querySelectorAll(".gallery-item img");
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+
+  images.forEach(img => {
+    img.addEventListener("click", () => {
+      lightbox.classList.add("active");
+      lightboxImg.src = img.src;
+    });
+  });
+
+  lightbox.addEventListener("click", () => {
+    lightbox.classList.remove("active");
+  });
+</script>
+
+</body>
+</html>
